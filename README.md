@@ -1,5 +1,5 @@
 
-# Hi, I'm Almene De Meran Meguimtsop!
+# Hi, I'm Almene!
 
 I am a PhD student in Computer Science at the University of Colorado Boulder, working with Prof. Daniel E. Acuna in the Science of Science and Computational Discovery Lab.
 
